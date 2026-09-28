@@ -10,24 +10,24 @@
 
 ## 🪞 About Me
 
-* 🎓 Computer Science Engineering student focused on **Backend & Full Stack Development**
-* ⚙️ I build **scalable web applications and backend systems** — not just tutorials, but real working products
-* 📈 Consistent GitHub contributor focused on building and shipping projects
-* 🧠 Currently sharpening **DSA, Backend API Design, and System Design**
-* ☁️ Exploring **Cloud, DevOps, and scalable system architecture**
-* 🤝 Open to internships, collaboration, and impactful software projects
+- 🎓 Computer Science Engineering student focused on **Backend & Full Stack Development**
+- ⚙️ I build **scalable web applications and backend systems** — not just tutorials, but real working products
+- 📈 Consistent GitHub contributor focused on building and shipping projects
+- 🧠 Currently sharpening **DSA, Backend API Design, and System Design**
+- ☁️ Exploring **Cloud, DevOps, and scalable system architecture**
+- 🤝 Open to internships, collaboration, and impactful software projects
 
 <br/>
 
 ## 🧬 Core Concepts
 
-|                                     |                                                   |
-| ----------------------------------- | ------------------------------------------------- |
-| 🧩 **Data Structures & Algorithms** | Efficient and optimized problem solving           |
-| 🏗️ **Object-Oriented Programming** | Clean and maintainable architecture               |
-| 🗄️ **Database Management Systems** | Reliable and scalable data layers                 |
-| 🌐 **Computer Networks**            | Understanding how distributed systems communicate |
-| 🖥️ **Operating Systems**           | Performance-aware system design                   |
+| | |
+|---|---|
+| 🧩 **Data Structures & Algorithms** | Efficient and optimized problem solving |
+| 🏗️ **Object-Oriented Programming** | Clean and maintainable architecture |
+| 🗄️ **Database Management Systems** | Reliable and scalable data layers |
+| 🌐 **Computer Networks** | Understanding how distributed systems communicate |
+| 🖥️ **Operating Systems** | Performance-aware system design |
 
 <br/>
 
@@ -99,42 +99,6 @@
 
 <br/>
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Neemasree&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-
-</div>
-
-<br/>
-
-## 🟩 Contribution Calendar
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/6366f1/Neemasree" width="95%"/>
-
-</div>
-
-<br/>
-
-## 📌 GitHub Profile Summary
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Neemasree&theme=tokyonight" width="95%"/>
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Neemasree&theme=tokyonight" height="180"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Neemasree&theme=tokyonight" height="180"/>
-
-</div>
-
-<br/>
-
 ## 🏆 GitHub Trophies
 
 <div align="center">
@@ -154,32 +118,3 @@ Full Stack Development       █████████████████
 Database Design              ████████████████░░░░░░  70%
 System Design                █████████████░░░░░░░░░  60%
 Cloud & DevOps               ████████████░░░░░░░░░░  55%
-```
-
-<br/>
-
-## 🔗 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Neemasree">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<i>⭐ Open to internships, collaboration, and building impactful software.</i>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Neemasree&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS"/>
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:8b5cf6,100:6366f1&height=120&section=footer" width="100%"/>
